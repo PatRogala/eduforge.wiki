@@ -1,3 +1,5 @@
+# Welcome to the EduForge Project Wiki
+
 This wiki serves as the central knowledge base for the **EduForge E-Learning Platform**. Here you'll find detailed documentation, development guides, architectural decisions, and conventions used throughout the project.
 
 Think of this wiki as a companion to the main project [README.md](../blob/main/README.md), offering more in-depth information on specific topics.
